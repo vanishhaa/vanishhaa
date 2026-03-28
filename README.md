@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi there
+hi my name is vanisha srivastava, i'm a student of vit bhopal university pursuing bachelor's degree in computer science i'm currently in my first year of engineering
 <!--
 **vanishhaa/vanishhaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
